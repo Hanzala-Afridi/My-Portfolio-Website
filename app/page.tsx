@@ -374,7 +374,7 @@ export default function Home() {
 
   const achievements = [
     "Project Manager at Ecrowntech, deploying HR, Attendance, and Accounting Systems for businesses",
-    "Founder of Specnova Innovation Technology, delivering projects for clients in Pakistan and Saudi Arabia",
+    "Freelance, delivering projects for clients in Pakistan and Saudi Arabia",
     "Built websites, customer chatbots, and digital marketing assets for restaurants and small businesses",
     "Provided academic project solutions (software & hardware) for students at Iqra and Bahria University",
     "Passionate about Generative & Agentic AI, Python development, and building autonomous systems",
@@ -397,14 +397,10 @@ export default function Home() {
                   </span>
                 </h1>
                 <h3 className="text-lg sm:text-xl lg:text-2xl font-medium text-gray-700 leading-snug max-w-3xl">
-                  Founder & CEO – SpecNova Innovation Technology | Project Manager | Technopreneurship Innovator | 
-                  Python Instructor | Computer Engineering Undergraduate (SSUET) | Pursuing Agentic AI & Robotics Engineering | 
-                  Freelance Instructor
+                  Freelance | Software & Automation Engineer | Technopreneur | Developing Innovative Agentic AI & Robotics Solutions | Delivering Innovative Solutions | Computer Engineering Technology Student
                 </h3>
 
-                <p className="text-base sm:text-lg text-gray-600 leading-relaxed max-w-xl mt-3">
-                  Delivering innovative software solutions for businesses
-                </p>
+               
               </div>
               
               <SocialButtons />
@@ -447,7 +443,10 @@ export default function Home() {
                 </h1>
                 
                 <p className="text-lg text-gray-600 leading-relaxed">
-                  I am Hanzala, a Computer Engineering Technology student at Sir Syed University of Engineering and Technology, Karachi. Alongside my academic journey, I have pursued technopreneurship and entrepreneurship, specializing in software solutions for businesses. I have also completed a Generative AI Chatbot course from Saylani Mass IT Training and am currently a certified Agentic AI & Robotics Engineer under the Governor IT Initiative.
+                 I am Hanzala, a Computer Engineering Technology student at Sir Syed University of Engineering and Technology in Karachi. Passionate about innovation, I have ventured into technopreneurship and entrepreneurship, specializing in developing software solutions tailored to meet business needs.
+
+                In addition to my academic journey, I have completed a Generative AI Chatbot course from Saylani Mass IT Training and am currently a certified Agentic AI & Robotics Engineer under the Governor IT Initiative. These experiences have provided me with the technical expertise and entrepreneurial mindset to build and deliver cutting-edge solutions in the fields of AI and Robotics.                </p>
+
                 </p>
 
                 <div className="space-y-4">
