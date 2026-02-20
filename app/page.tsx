@@ -121,14 +121,15 @@ export default function Home() {
 
   // Experience data
   const experiences = [
-    {
-      title: "Founder",
-      company: "SpecNova Innovation Technology",
+   {
+      title: "Freelance",
       services: [
         "Web Development",
+        "Software Development",
+        "Agentic AI",
+        "Delivering Software & Automation Solution",
         "Chatbot Development", 
         "Digital Marketing",
-        "Software Solutions",
         "Semester Project Support"
       ],
       icon: Building,
